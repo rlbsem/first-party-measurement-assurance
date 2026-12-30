@@ -96,7 +96,9 @@ The revised demonstration has **29 admission attempts, 19 distinct events, three
 
 **Native GoogleSQL also executed** against Google's separate public GA4 sample in a billing-disabled sandbox: two uncached queries agree on 14 purchase events, while 57 item rows, 13 distinct transaction IDs and two item/revenue disagreements remain visible. [Native results, job IDs and exact resource usage](docs/evidence/google-bigquery/README.md).
 
-![Executed warehouse proof and source-value distinction](docs/images/warehouse-proof.png)
+![Modernized Warehouse Proof & Execution Boundary Ledger](docs/evidence/console-redesign/after-proof-1440.png)
+
+*Fresh presentation capture of the modernized Warehouse Proof view ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original warehouse-proof screenshot](docs/images/warehouse-proof.png).*
 
 ## GA4 warehouse modeling extension
 
