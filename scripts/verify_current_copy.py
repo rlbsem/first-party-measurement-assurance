@@ -35,9 +35,10 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, target)
     # The original verifier sees a complete source checkout but writes only to this fresh copy.
+    # Archive integrity and redesign provenance were already verified above by check_manifest() and preserved().
     environment = dict(os.environ)
     environment.pop('PYTHONPATH', None)
-    result = subprocess.run([sys.executable, 'scripts/verify.py', '--check-archive'], cwd=checkout,
+    result = subprocess.run([sys.executable, 'scripts/verify.py'], cwd=checkout,
                             env=environment, timeout=900)
     assert before == {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in files()}, \
         'Root evidence/source changed during isolated reproduction'

@@ -1,16 +1,423 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First-Party Measurement Assurance | Project Revenue Integrity</title><link rel="stylesheet" href="/assets/style.css"></head>
-<body><aside class="rail"><a class="brand" href="/">M<span> / </span>A</a><p class="eyebrow">MEASUREMENT<br>ASSURANCE</p><nav aria-label="Investigations"><button class="nav active" data-tab="health">01 <span>Measurement health</span></button><button class="nav" data-tab="browser">02 <span>Inquiry laboratory</span></button><button class="nav" data-tab="proof">03 <span>Warehouse proof</span></button></nav><div class="rail-bottom"><span class="dot"></span> LOCAL EXECUTION<p>High-value projects.<br>Synthetic source evidence.</p><a href="https://github.com/rlbsem">Built by Richard Butts &#8599;</a></div></aside>
-<main><header><span>EVERMERE DESIGN + BUILD / FICTIONAL US OPERATOR</span><span class="pill">USD &middot; Controlled demonstration</span></header>
-<section id="health" class="panel"><div class="heading"><div><p class="eyebrow">01 / CONVERSION INTEGRITY</p><h1>Measure the project.<br>Protect the meaning.</h1><p class="intro">An inquiry is not a signed project. A deposit is not the full contract.<br>Reconcile each conversion against the source that has authority.</p></div><button id="refresh" class="secondary">Refresh ledger &#8635;</button></div>
-<div class="metrics financial"><article><span>Signed contracts / source</span><strong id="signed">--</strong><small>Independent signed commitments</small></article><article><span>Contract conversions / measured</span><strong id="measured-contract">--</strong><small>close_convert_lead &middot; contract basis</small></article><article><span>Payments received / source</span><strong id="cash">--</strong><small>Deposits + actual progress payments</small></article><article><span>Payment conversions / measured</span><strong id="measured-payment">--</strong><small>purchase &middot; payment basis</small></article></div>
-<div class="commercial-strip"><div><span>Proposal value / source</span><strong id="proposals">--</strong></div><p>Proposals &ne; signed contracts &ne; cash.<br>Contract and payment conversion values are never added together.</p></div>
-<div class="metrics compact"><article><span>Collector attempts</span><strong id="attempts">--</strong><small>Admission decisions</small></article><article><span>Distinct admitted events</span><strong id="accepted">--</strong><small>Browser + trusted offline lane</small></article><article><span>Replays contained</span><strong id="duplicates">--</strong><small>Event, conversion and transaction keys</small></article><article><span>Financial findings</span><strong id="exceptions">--</strong><small>Missing or incorrectly valued</small></article></div>
-<div class="grid"><article class="card"><div class="card-title"><h2>Conversion discrepancies</h2><span class="badge warn">Independent source comparison</span></div><p class="muted">Contract value and payment value retain separate business meaning. Every row has a source reference.</p><div class="table-wrap"><table><thead><tr><th>Project / conversion</th><th>Source USD</th><th>Measured USD</th><th>Finding</th></tr></thead><tbody id="reconciliation"></tbody></table></div><p class="note">A missing conversion is an investigation, not permission to reconstruct denied tracking.</p></article><article class="card"><h2>Collection decisions</h2><div id="decisions" class="bars"></div><p class="note">Rejected payloads are discarded. Browser-side suppression never reaches this receipt ledger.</p></article></div>
-<article class="card"><div class="card-title"><h2>Source lifecycle</h2><span class="badge">No CRM rebuild</span></div><div id="stages" class="lineage"></div><p class="note">Append-only synthetic facts record inquiries, qualification, consultations, proposals, signatures and payments. No event can promote a proposal to a signed contract.</p></article>
-<article class="card"><div class="card-title"><h2>Receipt trail</h2><span id="late" class="badge">Late arrivals: --</span></div><div id="receipts" class="receipts"></div><button id="close-detail" class="secondary hidden">Close receipt details</button><pre id="receipt-detail" class="hidden" aria-live="polite"></pre></article>
-<div class="boundary"><strong>Live local evidence &middot; synthetic business</strong><p>Local admission and source reconciliation execute. Google collection, a published GTM container and production GA4 to BigQuery integration are not claimed. Native warehouse proof is a separate lane.</p></div></section>
-<section id="browser" class="panel hidden"><p class="eyebrow">02 / INQUIRY LABORATORY</p><h1>A project begins<br>with a conversation.</h1><p class="intro">Real browser instrumentation for a fictional premium design-build operator.<br>The browser can request a consultation. It cannot certify a contract or a payment.</p><div class="grid browser-grid"><article class="card store"><div class="card-title"><span class="eyebrow">EVERMERE / DESIGN + BUILD</span><span class="badge">Fictional US project portfolio</span></div><div class="design-preview" aria-hidden="true"><div class="plan-grid"></div><div class="plan-home">RESIDENCE</div><div class="plan-pool">CUSTOM<br>POOL</div><div class="plan-terrace">OUTDOOR LIVING</div><span class="plan-label">CONCEPT STUDY / SYNTHETIC</span></div><h2>Considered spaces. Significant projects.</h2><p class="muted">Luxury landscape construction, custom pools, outdoor kitchens, hardscaping and premium renovations.</p><div class="project-examples"><div>Hardscaping<strong>$65,000</strong></div><div>Outdoor kitchen<strong>$125,000</strong></div><div>Custom pool<strong>$245,000</strong></div><div>Premium renovation<strong>$485,000</strong></div></div><p class="note">Fictional opportunity examples in USD. A project inquiry has no assigned conversion revenue.</p><label class="field-label" for="service">Explore a project type</label><select id="service"><option value="custom_pool">Custom pool</option><option value="landscape_construction">Landscape construction</option><option value="outdoor_kitchen">Outdoor kitchen</option><option value="hardscaping">Hardscaping</option><option value="premium_renovation">Premium renovation</option></select><div class="controls"><button id="inquiry">Request a synthetic consultation</button></div><p class="note">No name, email, address, payment details or private client information collected.</p></article>
-<div><article class="card consent"><div class="card-title"><h2>Measurement preferences</h2><span class="badge" id="consent-state">Denied by default</span></div><p>Analytics is optional. No measurement event or session identifier is queued before permission. The inquiry itself can still be recorded as an unvalued business request.</p><div class="controls"><button id="grant">Allow analytics</button><button id="revoke" class="secondary">Revoke permission</button></div><p class="note">Local permission model. A GTM consent implementation is documented separately; no CMP or Google tag is installed here.</p></article><article class="card"><h2>Instrument, inspect, recover</h2><p class="muted">GTM-compatible data layer v1 and internal collection envelope v2. One event identity survives delivery retries.</p><div class="controls"><button id="replay" class="secondary">Replay last event</button><button id="drift" class="secondary">Inject schema drift</button><button id="lost" class="secondary">Lose next acknowledgement</button><button id="retry" class="secondary">Retry pending</button><button id="spoof" class="secondary">Probe browser payment claim</button></div><p id="queue" class="note">Queue: 0 &middot; three attempts per delivery cycle</p></article></div></div><article class="card"><div class="card-title"><h2>GTM-compatible data-layer message</h2><span class="badge">Actual browser push</span></div><pre id="data-layer">No permitted inquiry event has been emitted.</pre></article><article class="card"><div class="card-title"><h2>Browser activity</h2><span class="badge">Actual HTTP / current session</span></div><pre id="activity" role="status" aria-live="polite">Ready. Analytics denied; no measurement request has been sent.</pre></article><p class="note">Reload resets permission. Synthetic offline conversions are supplied through the trusted Python fixture/adapter lane, not browser controls.</p></section>
-<section id="proof" class="panel hidden"><p class="eyebrow">03 / WAREHOUSE PROOF</p><h1>Follow the value.<br>Inspect the authority.</h1><p class="intro">Recorded source facts, exact USD reconciliation and independently rebuilt analytics.</p><div class="metrics"><article><span>dbt models</span><strong id="models">--</strong><small>Executed with DuckDB</small></article><article><span>dbt data tests</span><strong id="dbt-tests">--</strong><small>Final corrected build</small></article><article><span>Incremental / full</span><strong id="parity">--</strong><small>Every model row compared</small></article><article><span>Native BigQuery</span><strong>Executed</strong><small>Public sample only &middot; 2026-10-17</small></article></div><div class="grid"><article class="card"><h2>Three commercial facts. Three meanings.</h2><div class="journey"><div>01 / Proposal only &middot; premium renovation<strong>$485,000 is an estimate, not a sale</strong></div><div>02 / Signed contract &middot; custom pool<strong>$245,000 is a commitment, not cash</strong></div><div>03 / Deposit received &middot; same project<strong>$73,500 is payment, not another $245,000</strong></div></div><p>A faulty payment conversion reports $245,000. Source reconciliation exposes the $171,500 overstatement without silently repairing it.</p><p class="note" id="reconciled">Loading executed comparison...</p></article><article class="card"><h2>Execution ledger</h2><div class="proof-row"><span>Browser inquiry instrumentation</span><b>Local HTTP</b></div><div class="proof-row"><span>Source authority + reconciliation</span><b id="oracle">--</b></div><div class="proof-row"><span>GTM-compatible event messages</span><b>Local contract only</b></div><div class="proof-row"><span>Imported / published GTM container</span><b>Not executed</b></div><div class="proof-row"><span>Google MP validation server</span><b>Not executed</b></div><div class="proof-row"><span>Production GA4 to BigQuery</span><b>Not implemented</b></div></article></div><article class="card"><h2>Source authority and lineage</h2><div class="lineage"><span>Browser inquiry + consent</span><b>&rarr;</b><span>Versioned admission ledger</span><b>&larr;</b><span>Independent offline facts</span><b>&rarr;</b><span>dbt conversion reconciliation</span></div><p class="note">A signed-contract conversion uses contract value. A purchase uses a unique actual payment. Campaign context is descriptive and does not establish causal impact or cross-device identity.</p></article><div class="boundary"><strong>Official public-data lane</strong><p>Two uncached BigQuery queries executed on Google's public obfuscated ecommerce sample: both found 14 purchases, with 57 item rows and two item/revenue disagreements. Recorded native evidence is separate from these local DuckDB builds. It is not Evermere data or a live GA4 export.</p></div></section>
-<footer>FIRST-PARTY MEASUREMENT ASSURANCE <span>Permission &rarr; source authority &rarr; conversion integrity</span></footer></main><script src="/assets/app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>First-Party Measurement Assurance | Telemetry Diagnostics Workbench</title>
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <a class="brand-mark" href="/">M/A</a>
+        <div class="brand-meta">
+          <span class="brand-title">First-Party Measurement Assurance</span>
+          <span class="brand-sub">Evermere Design + Build &middot; Synthetic USD Ledger</span>
+        </div>
+      </div>
+      <nav class="tab-nav" aria-label="Investigations">
+        <button type="button" class="nav active" data-tab="health"><span class="nav-idx">01</span><span>Measurement health</span></button>
+        <button type="button" class="nav" data-tab="browser"><span class="nav-idx">02</span><span>Inquiry laboratory</span></button>
+        <button type="button" class="nav" data-tab="proof"><span class="nav-idx">03</span><span>Warehouse proof</span></button>
+      </nav>
+      <div class="env-tag">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Local loopback &middot; Synthetic</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- TAB 01: MEASUREMENT HEALTH -->
+    <section id="health" class="panel">
+      <div class="panel-header">
+        <div>
+          <p class="section-code">01 / Conversion Integrity &amp; Source Authority</p>
+          <h1>Commercial value separation and conversion reconciliation</h1>
+          <p class="panel-lead">Proposals, signed contracts, and collected payments remain distinct commercial grains reconciled against independent source facts.</p>
+        </div>
+        <button type="button" id="refresh" class="btn-secondary">Refresh ledger</button>
+      </div>
+
+      <div class="authority-band">
+        <section class="ledger-strip" aria-label="Commercial value separation in USD">
+          <div class="strip-head">
+            <h2>Commercial authority vs. measured conversions (USD)</h2>
+            <span class="strip-meta">Contract and payment values are never summed</span>
+          </div>
+          <div class="authority-grid">
+            <div class="authority-cell context-cell">
+              <span class="cell-label">Proposals (source context)</span>
+              <strong id="proposals" class="mono-kpi">--</strong>
+              <span class="cell-foot">Estimate only &middot; non-conversion</span>
+            </div>
+            <div class="authority-cell">
+              <span class="cell-label">Signed contracts (source)</span>
+              <strong id="signed" class="mono-kpi">--</strong>
+              <span class="cell-foot">Authoritative signed commitments</span>
+            </div>
+            <div class="authority-cell">
+              <span class="cell-label">Contract conversions (measured)</span>
+              <strong id="measured-contract" class="mono-kpi">--</strong>
+              <span class="cell-foot"><code class="inline-code">close_convert_lead</code> <span id="contract-delta" class="delta-inline"></span></span>
+            </div>
+            <div class="authority-cell">
+              <span class="cell-label">Payments received (source)</span>
+              <strong id="cash" class="mono-kpi">--</strong>
+              <span class="cell-foot">Deposits &amp; progress payments</span>
+            </div>
+            <div class="authority-cell">
+              <span class="cell-label">Payment conversions (measured)</span>
+              <strong id="measured-payment" class="mono-kpi">--</strong>
+              <span class="cell-foot"><code class="inline-code">purchase</code> <span id="payment-delta" class="delta-inline"></span></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="telemetry-strip" aria-label="Collector admission summary">
+          <div class="strip-head">
+            <h2>Admission telemetry</h2>
+            <span id="late" class="strip-meta mono-meta">Late arrivals: --</span>
+          </div>
+          <div class="telemetry-grid">
+            <div class="telemetry-cell">
+              <span class="cell-label">Collector attempts</span>
+              <strong id="attempts" class="mono-kpi">--</strong>
+              <span class="cell-foot">Total admission decisions</span>
+            </div>
+            <div class="telemetry-cell">
+              <span class="cell-label">Distinct admitted</span>
+              <strong id="accepted" class="mono-kpi">--</strong>
+              <span class="cell-foot">Browser + offline lane</span>
+            </div>
+            <div class="telemetry-cell">
+              <span class="cell-label">Replays contained</span>
+              <strong id="duplicates" class="mono-kpi">--</strong>
+              <span class="cell-foot">Event &amp; key dedup</span>
+            </div>
+            <div class="telemetry-cell alert-cell">
+              <span class="cell-label">Financial findings</span>
+              <strong id="exceptions" class="mono-kpi">--</strong>
+              <span class="cell-foot">Missing or mismatched</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="diagnostics-split">
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>Conversion discrepancies</h2>
+              <p class="box-sub">Independent source-to-measured reconciliation by project and value basis.</p>
+            </div>
+            <span class="tag-neutral">Independent source comparison</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Project / conversion</th>
+                  <th class="num">Source USD</th>
+                  <th class="num">Measured USD</th>
+                  <th class="num">Variance</th>
+                  <th>Finding</th>
+                </tr>
+              </thead>
+              <tbody id="reconciliation"></tbody>
+            </table>
+          </div>
+          <p class="box-note">A missing conversion triggers investigation; it does not authorize reconstructing denied browser tracking.</p>
+        </article>
+
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>Admission decision distribution</h2>
+              <p class="box-sub">Share of collector admission outcomes across browser and offline lanes.</p>
+            </div>
+          </div>
+          <div id="decisions" class="bars"></div>
+          <p class="box-note">Rejected payloads are discarded without retaining raw bytes. Browser-side suppression never reaches this ledger.</p>
+        </article>
+      </div>
+
+      <article class="panel-box">
+        <div class="box-head">
+          <div>
+            <h2>Source lifecycle counts</h2>
+            <p class="box-sub">Append-only synthetic business facts; no browser event can promote a proposal to a signed contract.</p>
+          </div>
+          <span class="tag-neutral">No CRM rebuild</span>
+        </div>
+        <div id="stages" class="stage-bar"></div>
+      </article>
+
+      <article class="panel-box">
+        <div class="box-head">
+          <div>
+            <h2>Recent admission receipt trail</h2>
+            <p class="box-sub">Select any receipt to inspect its redacted decision record and admitted event linkage.</p>
+          </div>
+          <button type="button" id="close-detail" class="btn-secondary hidden">Close receipt inspector</button>
+        </div>
+        <div id="receipts" class="receipts"></div>
+        <pre id="receipt-detail" class="inspector-pre hidden" tabindex="0" aria-live="polite"></pre>
+      </article>
+
+      <div class="boundary">
+        <strong>Execution boundary &middot; Local synthetic ledger</strong>
+        <p>Local admission and source reconciliation execute live against SQLite. Google collection, a published GTM container, and production GA4-to-BigQuery export are not claimed. Native BigQuery warehouse proof is documented in a separate lane.</p>
+      </div>
+    </section>
+
+    <!-- TAB 02: INQUIRY LABORATORY -->
+    <section id="browser" class="panel hidden">
+      <div class="panel-header">
+        <div>
+          <p class="section-code">02 / Browser Consent &amp; Instrumentation Bench</p>
+          <h1>Live inquiry instrumentation and fault-injection probes</h1>
+          <p class="panel-lead">Real loopback HTTP collection for fictional operator Evermere Design + Build. The browser can record an unvalued consultation request; it cannot certify contracts or payments.</p>
+        </div>
+      </div>
+
+      <div class="lab-split">
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>Operator consultation context</h2>
+              <p class="box-sub">Synthetic USD project tiers. Inquiries carry zero assigned conversion value.</p>
+            </div>
+            <span class="tag-neutral">Fictional US portfolio</span>
+          </div>
+          <table class="tier-table">
+            <thead>
+              <tr>
+                <th>Project scope</th>
+                <th class="num">Typical contract scope</th>
+                <th>Inquiry value</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Hardscaping</td><td class="num mono">$65,000</td><td class="mono muted-val">$0 (unvalued)</td></tr>
+              <tr><td>Outdoor kitchen</td><td class="num mono">$125,000</td><td class="mono muted-val">$0 (unvalued)</td></tr>
+              <tr><td>Custom pool</td><td class="num mono">$245,000</td><td class="mono muted-val">$0 (unvalued)</td></tr>
+              <tr><td>Premium renovation</td><td class="num mono">$485,000</td><td class="mono muted-val">$0 (unvalued)</td></tr>
+            </tbody>
+          </table>
+
+          <div class="form-block">
+            <label class="field-label" for="service">Select synthetic project type</label>
+            <div class="form-row">
+              <select id="service">
+                <option value="custom_pool">Custom pool</option>
+                <option value="landscape_construction">Landscape construction</option>
+                <option value="outdoor_kitchen">Outdoor kitchen</option>
+                <option value="hardscaping">Hardscaping</option>
+                <option value="premium_renovation">Premium renovation</option>
+              </select>
+              <button type="button" id="inquiry" class="btn-primary">Request a synthetic consultation</button>
+            </div>
+            <p class="box-note">No name, email, address, payment details, cookies, or web-storage identifiers are collected.</p>
+          </div>
+        </article>
+
+        <div class="lab-controls-col">
+          <article class="panel-box consent-box">
+            <div class="box-head">
+              <div>
+                <h2>Measurement consent gate</h2>
+                <p class="box-sub">No measurement event or session ID is queued before explicit permission.</p>
+              </div>
+              <span id="consent-state" class="consent-indicator is-denied">Denied by default</span>
+            </div>
+            <div class="controls">
+              <button type="button" id="grant" class="btn-primary">Allow analytics</button>
+              <button type="button" id="revoke" class="btn-secondary">Revoke permission</button>
+            </div>
+            <p class="box-note">Local in-memory session model with generation fencing; page reload resets permission. No CMP or third-party Google tag is installed.</p>
+          </article>
+
+          <article class="panel-box">
+            <div class="box-head">
+              <div>
+                <h2>Delivery &amp; contract fault probes</h2>
+                <p class="box-sub">GTM-compatible data layer v1 and closed collection envelope v2 with stable event identity across retries.</p>
+              </div>
+            </div>
+            <div class="controls probe-controls">
+              <button type="button" id="replay" class="btn-secondary">Replay last event</button>
+              <button type="button" id="drift" class="btn-secondary">Inject schema drift</button>
+              <button type="button" id="lost" class="btn-secondary">Lose next acknowledgement</button>
+              <button type="button" id="retry" class="btn-secondary">Retry pending</button>
+              <button type="button" id="spoof" class="btn-secondary">Probe browser payment claim</button>
+            </div>
+            <p id="queue" class="queue-readout">Queue: 0 | three attempts per delivery cycle</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="monitors-split">
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>GTM-compatible data-layer message</h2>
+              <p class="box-sub">Validated against <code class="inline-code">contracts/data-layer-v1.json</code></p>
+            </div>
+            <span class="tag-neutral">Actual browser push</span>
+          </div>
+          <pre id="data-layer" class="terminal-pre" tabindex="0">No permitted inquiry event has been emitted.</pre>
+        </article>
+
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>Browser HTTP activity log</h2>
+              <p class="box-sub">Live loopback admission, retry, and authority responses</p>
+            </div>
+            <span class="tag-neutral">Current session</span>
+          </div>
+          <pre id="activity" class="terminal-pre" tabindex="0" role="status" aria-live="polite">Ready. Analytics denied; no measurement request has been sent.</pre>
+        </article>
+      </div>
+
+      <p class="panel-footnote">Reload resets consent state. Synthetic offline contract and payment conversions are admitted exclusively through the trusted Python fixture/adapter lane, never browser endpoints.</p>
+    </section>
+
+    <!-- TAB 03: WAREHOUSE PROOF -->
+    <section id="proof" class="panel hidden">
+      <div class="panel-header">
+        <div>
+          <p class="section-code">03 / Warehouse Reconciliation &amp; Execution Proof</p>
+          <h1>Independent dbt verification and explicit system boundaries</h1>
+          <p class="panel-lead">Authoritative source facts, exact USD grain separation, and independent incremental-versus-full-refresh model parity.</p>
+        </div>
+      </div>
+
+      <div class="metrics proof-kpis">
+        <article>
+          <span class="cell-label">dbt models</span>
+          <strong id="models" class="mono-kpi">--</strong>
+          <small>Executed locally with DuckDB</small>
+        </article>
+        <article>
+          <span class="cell-label">dbt data tests</span>
+          <strong id="dbt-tests" class="mono-kpi">--</strong>
+          <small>Final corrected warehouse build</small>
+        </article>
+        <article>
+          <span class="cell-label">Incremental / full parity</span>
+          <strong id="parity" class="mono-kpi">--</strong>
+          <small>Row-for-row model comparison</small>
+        </article>
+        <article>
+          <span class="cell-label">Native BigQuery lane</span>
+          <strong class="mono-kpi">Executed</strong>
+          <small>Public sample &amp; isolated dbt runs</small>
+        </article>
+      </div>
+
+      <div class="proof-split">
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>Commercial fact separation example</h2>
+              <p class="box-sub">Why a $73,500 deposit cannot be reported as a second $245,000 purchase.</p>
+            </div>
+          </div>
+          <table class="fact-table">
+            <thead>
+              <tr>
+                <th>Stage</th>
+                <th>Synthetic business event</th>
+                <th class="num">Authoritative USD</th>
+                <th>Accounting meaning</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono">01</td>
+                <td>Proposal only &middot; premium renovation</td>
+                <td class="num mono">$485,000</td>
+                <td>Estimate only; not a sale or conversion</td>
+              </tr>
+              <tr>
+                <td class="mono">02</td>
+                <td>Signed contract &middot; custom pool</td>
+                <td class="num mono">$245,000</td>
+                <td>Contract commitment; not collected cash</td>
+              </tr>
+              <tr class="row-alert">
+                <td class="mono">03</td>
+                <td>Deposit received &middot; same project</td>
+                <td class="num mono">$73,500</td>
+                <td>Actual payment; faulty $245,000 tag exposes $171,500 overstatement</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="box-note" id="reconciled">Loading executed comparison...</p>
+        </article>
+
+        <article class="panel-box">
+          <div class="box-head">
+            <div>
+              <h2>Execution boundary ledger</h2>
+              <p class="box-sub">Strict separation of locally executed controls from external integrations.</p>
+            </div>
+          </div>
+          <table class="ledger-table">
+            <thead>
+              <tr>
+                <th>Capability lane</th>
+                <th class="num">Verified status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Browser inquiry instrumentation</td><td class="num mono status-ok">Local HTTP</td></tr>
+              <tr><td>Source authority + reconciliation</td><td class="num mono status-ok" id="oracle">--</td></tr>
+              <tr><td>GTM-compatible event messages</td><td class="num mono">Local contract only</td></tr>
+              <tr><td>Imported / published GTM container</td><td class="num mono status-muted">Not executed</td></tr>
+              <tr><td>Google MP validation server</td><td class="num mono status-muted">Not executed</td></tr>
+              <tr><td>Production GA4 to BigQuery</td><td class="num mono status-muted">Not implemented</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+
+      <article class="panel-box">
+        <div class="box-head">
+          <div>
+            <h2>Source authority and analytical lineage</h2>
+            <p class="box-sub">Campaign context remains descriptive and never overrides contract or payment authority.</p>
+          </div>
+        </div>
+        <div class="lineage-track">
+          <div class="lineage-node"><span class="node-step">Stage A</span><strong>Browser inquiry + consent</strong></div>
+          <span class="lineage-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg></span>
+          <div class="lineage-node"><span class="node-step">Stage B</span><strong>Versioned admission ledger</strong></div>
+          <span class="lineage-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 8H3m4-4L3 8l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg></span>
+          <div class="lineage-node"><span class="node-step">Stage C</span><strong>Independent offline facts</strong></div>
+          <span class="lineage-arrow" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg></span>
+          <div class="lineage-node node-final"><span class="node-step">Stage D</span><strong>dbt conversion reconciliation</strong></div>
+        </div>
+        <p class="box-note">A signed-contract conversion uses contract value. A purchase uses a unique actual payment. Campaign context does not establish causal impact or cross-device identity.</p>
+      </article>
+
+      <div class="boundary">
+        <strong>Official public-data lane</strong>
+        <p>Two uncached BigQuery queries executed on Google's public obfuscated ecommerce sample: both found 14 purchases, with 57 item rows and two item/revenue disagreements. Recorded native evidence is separate from these local DuckDB builds. It is not Evermere data or a live GA4 export.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>First-Party Measurement Assurance &middot; Local Synthetic Diagnostics</span>
+      <span>Permission &rarr; Source Authority &rarr; Conversion Integrity &middot; <a href="https://github.com/rlbsem">Richard Butts</a></span>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
