@@ -6,7 +6,9 @@
 
 The local browser, HTTP and DuckDB/dbt workflows execute with synthetic USD project data. Native BigQuery evidence includes separate public-sample queries and a completed synthetic dbt/MERGE acceptance. The core application runs without private credentials.
 
-![Executed project measurement-health console](docs/images/measurement-health.png)
+![Modernized First-Party Measurement Health Console — Telemetry Signal Diagnostics Workbench](docs/evidence/console-redesign/after-health-1440.png)
+
+*Fresh presentation capture of the modernized measurement-health console ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original measurement-health screenshot](docs/images/measurement-health.png).*
 
 The exact fixture has **$920,000 in proposals, $435,000 in signed contracts and $143,500 in actual payments**. Measured contract conversions total $190,000; measured payment conversions total $302,000. The system exposes three financial findings: a missing $245,000 contract conversion, a missing $13,000 progress-payment conversion and a deposit overstated by $171,500.
 
@@ -44,7 +46,9 @@ After starting the server above, open `http://127.0.0.1:8550` in a browser on th
 2. **Inquiry laboratory:** request a consultation before permission, allow analytics, inspect the real GTM-compatible data-layer message, replay it, introduce schema drift and lose an acknowledgement.
 3. **Warehouse proof:** inspect recorded local dbt results, the exact contract-versus-deposit failure and explicit native-access limits.
 
-![Real inquiry instrumentation with the actual data-layer message](docs/images/browser-laboratory.png)
+![Modernized Inquiry Laboratory with live GTM data-layer and HTTP telemetry](docs/evidence/console-redesign/after-laboratory-1440.png)
+
+*Fresh presentation capture of the modernized inquiry laboratory ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical acceptance capture preserved byte-for-byte: [original browser-laboratory screenshot](docs/images/browser-laboratory.png).*
 
 Screenshots show the running application; decorative visuals use CSS. The synthetic opportunities range from $65,000 to $485,000. Browser inquiries collect no contact details and carry no assumed sales or payment value. [Browser and screenshot evidence](docs/evidence/browser.json).
 

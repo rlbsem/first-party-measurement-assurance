@@ -1,0 +1,27 @@
+{
+  "scope": "Presentation-only console redesign for First-Party Measurement Assurance; historical docs/images/* and docs/evidence/* remain byte-for-byte unchanged.",
+  "baseline_revision": "6d36cde6cb23e56d93e7630e4e619b2ff0908a40",
+  "baseline_web_sha256": {
+    "web/index.html": "47898de7e6d889540c9cbce8642b6ce76adc84e5e95d4def39c508d49e26b021",
+    "web/style.css": "fcc5dd6f65bf04882efdf6f548211221df887a8a1a772e33a81f6ae6846709bd",
+    "web/app.js": "9af98c38960d31949a24c8ad1a24d5a2871bbe277e34c0e67a280ad82e5429b8"
+  },
+  "current_web_sha256": {
+    "web/index.html": "1a6d67dee9b14644f66a627a26b37de9404d728374bf593a69594332cd784e01",
+    "web/style.css": "9bffaf7834722343eaf3306e2d431f1e668fd18ab71106cbcfa8c4ca5f5180e3",
+    "web/app.js": "2979daa93ac092d68327a7e19d921a4b60617e8746a5ec1a81a53886882d4e86"
+  },
+  "a11y_wcag21aa_states_passed": 7,
+  "responsive_states_passed": 15,
+  "preview_sha256": {
+    "docs/evidence/console-redesign/after-health-1440.png": "c767ae857f429323071e5e9f5342672dafbce838a34c7d84d9f7b302bee787ae",
+    "docs/evidence/console-redesign/after-health-full-1440.png": "db6296b3ae7758aa8b3412c095f5995f927edd8ab50c6fcfd07fa4937a3fc1c0",
+    "docs/evidence/console-redesign/after-laboratory-1440.png": "d24054320276a4e54584f254cbcc6662ff2970c6f9ac59c568fc8d2d97331fa1",
+    "docs/evidence/console-redesign/after-mobile-health-320.png": "eda44c94a080f5e2a97fe150d63918b6ce8894f8d65fc08037f18aa3514c6558",
+    "docs/evidence/console-redesign/after-mobile-health-390.png": "bf3932265d8c1f6a8620bb9cc485889c35629879412df8ab2bb390b87c8e12df",
+    "docs/evidence/console-redesign/after-proof-1440.png": "de6eefe059cd44c28aafca02006cada12c0fcb842c95ecc8b60ac6209079b95c",
+    "docs/evidence/console-redesign/before-health-1440.png": "a79cd9cbe4c04c78e13c7f09a0415cc6a1a7fb894eca3570d1d38fdbf0ae9b95",
+    "docs/evidence/console-redesign/before-laboratory-1440.png": "1b20f5c24911026f9f41cfe2c568beea2b23d30120b935e8fa611ab3f6230c16",
+    "docs/evidence/console-redesign/before-proof-1440.png": "8dcdac54b68c078680781d8c6622aa5735ecab44386758e80a6f35ec65440d19"
+  }
+}
